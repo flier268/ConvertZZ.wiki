@@ -5,3 +5,6 @@
   * [建立"傳送到"的捷徑](https://github.com/flier268/ConvertZZ/wiki/%E5%82%B3%E9%80%81%E5%88%B0)
 * [命令方式執行編碼轉換](https://github.com/flier268/ConvertZZ/wiki/%E5%91%BD%E4%BB%A4%E6%96%B9%E5%BC%8F%E5%9F%B7%E8%A1%8C%E7%B7%A8%E7%A2%BC%E8%BD%89%E6%8F%9B)
   * [使用萬用字元](https://github.com/flier268/ConvertZZ/wiki/%E4%BD%BF%E7%94%A8%E8%90%AC%E7%94%A8%E5%AD%97%E5%85%83)
+* 開發
+  * [語料回環修正詞典](https://github.com/flier268/ConvertZZ/wiki/語料回環修正詞典)
+  * [Wiki 維護](https://github.com/flier268/ConvertZZ/wiki/Wiki維護)
